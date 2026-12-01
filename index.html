@@ -33,6 +33,8 @@
     function openDashboard(role) {
       if (role === "admin") {
         window.location.href = "dashboard/admin-dashboard.html";
+      } else if (role === "manager") {
+        window.location.href = "dashboard/manager-dashboard.html";
       } else {
         window.location.href = "dashboard/staff-dashboard.html";
       }
